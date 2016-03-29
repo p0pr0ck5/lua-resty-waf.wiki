@@ -1,0 +1,1 @@
+This page documents known limitations with the included ModSecurity rule translation tooling.
