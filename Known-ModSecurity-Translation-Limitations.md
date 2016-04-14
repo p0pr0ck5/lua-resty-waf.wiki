@@ -101,7 +101,6 @@ The following transforms are **not** supported by translation at this time:
 * parityZero7bit
 * removeNulls
 * replaceNulls
-* urlDecodeUni
 * urlEncode
 * utf8toUnicode
 
