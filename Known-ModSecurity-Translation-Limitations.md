@@ -143,14 +143,11 @@ The following actions are **not** supported by translation at this time (note th
 
 The following operators are **not** supported by translation at this time:
 
-* detectSQLi
-* detectXSS
 * fuzzyHash
 * geoLookup
 * gsbLookup
 * inspectFile
 * rsub
-* strmatch
 * validateByteRange
 * validateDTD
 * validateHash
