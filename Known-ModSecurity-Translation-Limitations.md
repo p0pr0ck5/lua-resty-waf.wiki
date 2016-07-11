@@ -101,13 +101,11 @@ The following actions are **not** supported by translation at this time (note th
 
 * accuracy
 * append
-* auditlog
 * capture
 * ctl
 * deprecatevar
 * drop
 * exec
-* log
 * maturity
 * multiMatch
 * pause
