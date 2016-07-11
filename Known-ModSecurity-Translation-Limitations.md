@@ -69,15 +69,6 @@ The following variables are **not** supported by translation at this time:
 * SESSIONID
 * STREAM_INPUT_BODY
 * STREAM_OUTPUT_BODY
-* TIME
-* TIME_DAY
-* TIME_EPOCH
-* TIME_HOUR
-* TIME_MIN
-* TIME_MON
-* TIME_SEC
-* TIME_WDAY
-* TIME_YEAR
 * UNIQUE_ID
 * URLENCODED_ERROR
 * USERID
