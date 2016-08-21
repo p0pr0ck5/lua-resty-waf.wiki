@@ -81,7 +81,6 @@ The following variables are **not** supported by translation at this time:
 
 The following transforms are **not** supported by translation at this time (note that an unsupported transformation will not prevent translating of the rule; however, be advised this may lead to unexpected behavior depending on the missing translation)::
 
-* cmdLine
 * cssDecode
 * escapeSeqDecode
 * jsDecode
