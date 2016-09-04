@@ -98,33 +98,27 @@ The following transforms are **not** supported by translation at this time (note
 
 The following actions are **not** supported by translation at this time (note that an unsupported action will not prevent translating of the rule; however, be advised this may lead to unexpected behavior depending on the missing translation):
 
-* accuracy
 * append
 * capture
 * ctl
 * deprecatevar
 * drop
 * exec
-* maturity
 * multiMatch
 * pause
 * prepend
 * proxy
 * redirect
-* rev
 * sanitiseArg
 * sanitiseMatched
 * sanitiseMatchedBytes
 * sanitiseRequestHeader
 * sanitiseResponseHeader
-* severity
 * setuid
 * setrsc
 * setsid
 * setenv
 * status
-* tag
-* ver
 * xmlns
 
 ## Operators
