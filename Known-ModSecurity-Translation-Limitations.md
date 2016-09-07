@@ -102,10 +102,8 @@ The following actions are **not** supported by translation at this time (note th
 * capture
 * ctl
 * deprecatevar
-* drop
 * exec
 * multiMatch
-* pause
 * prepend
 * proxy
 * redirect
