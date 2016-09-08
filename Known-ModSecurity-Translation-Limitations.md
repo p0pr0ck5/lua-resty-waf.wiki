@@ -116,7 +116,6 @@ The following actions are **not** supported by translation at this time (note th
 * setrsc
 * setsid
 * setenv
-* status
 * xmlns
 
 ## Operators
