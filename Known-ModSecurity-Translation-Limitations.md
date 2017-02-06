@@ -99,8 +99,7 @@ The following transforms are **not** supported by translation at this time (note
 The following actions are **not** supported by translation at this time (note that an unsupported action will not prevent translating of the rule; however, be advised this may lead to unexpected behavior depending on the missing translation):
 
 * append
-* capture
-* ctl
+* ctl (some options)
 * deprecatevar
 * exec
 * multiMatch
