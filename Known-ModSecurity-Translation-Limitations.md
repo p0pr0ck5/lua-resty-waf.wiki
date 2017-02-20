@@ -84,8 +84,6 @@ The following transforms are **not** supported by translation at this time (note
 * cssDecode
 * escapeSeqDecode
 * jsDecode
-* none
-* normalisePathWin
 * parityEven7bit
 * parityOdd7bit
 * parityZero7bit
