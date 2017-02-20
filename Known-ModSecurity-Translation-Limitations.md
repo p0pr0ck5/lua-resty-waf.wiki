@@ -54,7 +54,6 @@ The following variables are **not** supported by translation at this time:
 * REQBODY_ERROR_MSG
 * REQBODY_PROCESSOR
 * REQUEST_BODY_LENGTH
-* REQUEST_URI_RAW
 * SCRIPT_BASENAME
 * SCRIPT_FILENAME
 * SCRIPT_GID
