@@ -89,8 +89,6 @@ The following transforms are **not** supported by translation at this time (note
 * parityEven7bit
 * parityOdd7bit
 * parityZero7bit
-* removeNulls
-* replaceNulls
 * urlEncode
 * utf8toUnicode
 
