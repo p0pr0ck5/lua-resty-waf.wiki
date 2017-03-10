@@ -18,14 +18,9 @@ The following variables are **not** supported by translation at this time:
 * AUTH_TYPE
 * DURATION
 * ENV
-* FILES
-* FILES_COMBINED_SIZE
-* FILES_NAMES
 * FULL_REQUEST
 * FULL_REQUEST_LENGTH
-* FILES_SIZES
 * FILES_TMPNAMES
-* FILES_TMP_CONTENT
 * GEO
 * HIGHEST_SEVERITY
 * INBOUND_DATA_ERROR
@@ -80,9 +75,7 @@ The following variables are **not** supported by translation at this time:
 
 The following transforms are **not** supported by translation at this time (note that an unsupported transformation will not prevent translating of the rule; however, be advised this may lead to unexpected behavior depending on the missing translation):
 
-* cssDecode
 * escapeSeqDecode
-* jsDecode
 * parityEven7bit
 * parityOdd7bit
 * parityZero7bit
