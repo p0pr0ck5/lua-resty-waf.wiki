@@ -14,7 +14,6 @@ Most ModSecurity configuration directives are not compatible, as they are design
 
 The following variables are **not** supported by translation at this time:
 
-* ARGS_COMBINED_SIZE
 * AUTH_TYPE
 * DURATION
 * ENV
